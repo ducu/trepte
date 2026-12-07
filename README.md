@@ -17,3 +17,7 @@ După o modificare în `template.html`:
 python3 build.py
 git commit -am "…" && git push
 ```
+
+## Card de previzualizare
+
+`og.jpg` e cardul care apare când linkul se trimite pe WhatsApp, Facebook etc. Cardurile pentru pagina principală, Sublinieri și Trepte se generează local, din `ducu.github.io`: `python3 og.py` (Pillow și fonturile macOS); după aceea comiți `og.jpg`. Platformele țin cardul în cache: repune linkul în [Sharing Debugger](https://developers.facebook.com/tools/debug/).
